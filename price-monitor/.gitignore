@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyc/**
+.pytest_cache/
+*.sqlite
+migrations/versions/*.py_
+venv/
+.env.local
+.DS_Store
